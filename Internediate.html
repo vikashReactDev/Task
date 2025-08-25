@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="FilterFun()">Filter Method</button>
+    <div id="filtermethod"></div>
+    <br>
+
+    <button onclick="FindFun()">Find Method</button>
+    <div id="Findmethod"></div>
+    <script>
+
+        // Filter Methods Start
+        const students = [
+            { name: "Alice", marks: 82 },
+            { name: "Bob", marks: 45 },
+            { name: "Charlie", marks: 72 },
+            { name: "David", marks: 60 }
+        ];
+
+        function FilterFun(){
+            let higermarks = students.filter(function(value){
+                return value.marks >= 60;
+            })
+            console.log("Higer Marks:", higermarks)
+             const resultdiv = document.getElementById("filtermethod");
+            resultdiv.innerHTML = "Higher Marks : <br>";
+
+            higermarks.forEach(function(value){
+                 resultdiv.innerHTML += value.name + ":" + value.marks + "<br>";
+
+            })
+        }
+
+        // filter Methods End
+
+
+        // Find Methods Start
+             
+        function FindFun(){
+            const lowmarks = students.find(function(value){
+                return value.marks <= 45;
+            })
+            console.log("First Low Marks:", lowmarks)
+
+            const resultdiv = document.getElementById("Findmethod");
+            resultdiv.innerHTML = "First Low Marks : <br>";
+            lowmarks.forEach(function(value){
+                   resultdiv.innerHTML += value.name + ":" + value.marks + "<br>";
+
+
+            })
+        
+        }
+       
+    </script>
+</body>
+</html>

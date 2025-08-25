@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Filter Methods -->
+    <button onclick="Filterfun()">Filter Method</button>
+    <div id="filtermethod"></div>
+    <br>
+
+    <button onclick="findfun()">Find Method</button>
+    <div id="Findmethod"></div>
+    <script>
+         function Filterfun() {
+            const numbers = [1, 2, 3, 4, 5, 6];
+            const evenNumbers = numbers.filter(function(num) {
+                return num % 2 === 0;
+            });
+            const resultDiv = document.getElementById("filtermethod");
+            resultDiv.innerHTML = "Even Numbers: ";
+
+            evenNumbers.forEach(function(num) {
+                resultDiv.innerHTML += num + " ";
+            });
+        }
+
+        <!-- Find Methods -->
+
+        function findfun() {
+            const numbers = [3,7,-2,9,-8,10];
+            const firstEven = numbers.find(function(num) {
+                return num < 0;
+            });
+            const resultDiv = document.getElementById("Findmethod")
+            resultDiv.innerHTML = `First Negetive Number:  ${firstEven}`;
+        }
+
+
+           
+        
+    
+    </script>
+</body>
+</html>
