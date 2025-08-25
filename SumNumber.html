@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="myFunction()">Try it</button>
+    <div id="Demo"></div>
+    <script>
+        let text= document.getElementById("Demo")
+        text.innerHTML=" ";
+       let arr = []
+        for ( let i= 5 ; i<=25 ; i+=5)
+        {
+            arr.push(i)
+
+        }
+        
+        console.log("Array", arr)
+         let sum = 0;
+        function myFunction() {
+            arr.forEach(function(value){
+                text.innerHTML += value + " ";
+                sum += value
+            })
+            text.innerHTML += "<br> Sum is : " + sum;
+        }
+    </script>
+</body>
+</html>

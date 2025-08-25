@@ -10,8 +10,14 @@
     <script>
         const person = {fname:"john", lname:"doe", age:50};
         const text = document.getElementById("text");
+        let textContent = "<ul>";
         for (let x in person) {
-    text.innerHTML += x + ": " + person[x] + "<br>";}
+          x.forEach(function(value,index){
+            text.innerHTML += `<li> Index: ${index}, Value: ${Value} </li>`;
+          })
+        }
+        textContent += "</ul>";
+        text.innerHTML = textContent;
     
     </script>
 </body>

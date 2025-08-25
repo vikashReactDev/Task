@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="demo"></div>
+    <button onclick="myFunction()">Display Names</button>
+    <script>
+        const Name = ["vikash" ,"Ronak", "Rohit", "Sahil", "Amit"];
+        const text = document.getElementById("demo");
+        text.innerHTML = " ";
+        let textContent = "<ul>";
+            function myFunction() {
+                Name.forEach(function(value, index){
+                    text.innerHTML += `<li> Index: ${index}, Value: ${value} </li>`;
+                })
+            }
+    </script>
+</body>
+</html>

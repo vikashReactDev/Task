@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+     <div id="demo"></div>
+     <button onclick="myFunction()">Check Even Numbers</button>
+    <script>
+        const number = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        const text = document.getElementById("demo");
+        text.innerHTML = " ";
+
+        function myFunction() {
+           number.forEach(function(value, index) {
+               if ( value % 2 === 0){
+                 text.innerHTML += ` <p> Index: ${index}, value: ${value} </P>`;
+               }
+               else {
+                text.innerHTML += ` <p> Index: ${index} , Value: ${value} is Not even </p>`;
+               }
+        
+           })
+        }
+    </script>
+</body>
+</html>

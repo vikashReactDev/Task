@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="inputvalue" placeholder="Enter Number" onchange="multi(event)">
+    <button onclick="Showtable()"> Print Table</button>
+    <div id="demo"></div>
+    <script>
+        let inputval = 1
+        function multi(event){
+            inputval= event.target.value;
+            let number = document.getElementById("inputvalue").value;
+            console.log("Number :", number)
+        }
+
+        const arr=[]
+        for (let i=1; i<=10; i++)
+        {
+            arr.push(i)
+        }
+        console.log("arr value:", arr)
+      function Showtable (){
+         let Newnumber = arr.map(function(valu){
+            return `${inputval} X ${valu} : ${inputval*valu}`
+         }) 
+          console.log(Newnumber)
+
+         let text = document.getElementById("demo")
+      text.innerHTML = " ";
+       arr.forEach(function(value){
+           text.innerHTML += `${inputval} X ${value} : ${inputval*value},` })
+           
+      }
+      
+      
+
+    </script>
+</body>
+</html>
